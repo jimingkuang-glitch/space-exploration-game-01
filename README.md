@@ -1,8 +1,24 @@
-# Farlight Charter
+# space-exploration-game-01
+
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/jimingkuang-glitch/space-exploration-game-01/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/jimingkuang-glitch/space-exploration-game-01/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 An original 2D space exploration game. You fly the survey ship **Kestrel** across the
 unmapped **Veridian Reach**: chart 8 worlds, track down 6 hidden anomalies, and bring the
 ship home before the fuel runs out.
+
+## Run it
+
+```sh
+node serve.ts        # serves game/ at http://localhost:8080
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards</sub>
+
+---
 
 ## How to play
 
@@ -30,12 +46,6 @@ ship home before the fuel runs out.
 - `main.ts` — the entrypoint: copies `game/` and `screenshots/` to `/output` and writes
   `/output/dossier.json` with the vendored make.fun library.
 - `screenshots/` — 4 renders of the game's own code in a browser (cover first).
-
-## Run it
-
-```sh
-node serve.ts        # serves game/ at http://localhost:8080
-```
 
 ## Build the entry
 
